@@ -13,10 +13,10 @@ Movie Library — это графическое приложение для хр
 
 Инструкция по запуску:
 
-Скачайте файл `Movie Library.py`
+1. Скачайте файл `Movie Library.py`
 2. Откройте терминал/командную строку в папке с файлом
 3. Выполните команду:
-   python movie_library.py
+4. python movie_library.py
 
 Требования:
 - Python 3.6 или выше
